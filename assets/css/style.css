@@ -606,7 +606,28 @@ html.no-js .preloader { display: none; }
   transition: width 0.35s var(--ease), background 0.25s ease;
 }
 .scroll-cue:hover .scroll-cue__line { width: 58px; background: var(--lime); }
-.hero__cta { justify-self: end; }
+.hero__lead {
+  max-width: 620px;
+  margin-top: clamp(20px, 2.6vh, 30px);
+  font-family: var(--font-secondary);
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.66);
+}
+.hero__actions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 22px;
+}
+.hero__portfolio {
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.76);
+}
+.hero__portfolio:hover { color: var(--white); }
 
 /* Entrance */
 .js [data-hero] {
@@ -717,6 +738,47 @@ html.no-js .preloader { display: none; }
 }
 
 /* ==========================================================================
+   Practice
+   ========================================================================== */
+
+.practice {
+  padding: clamp(100px, 11vw, 160px) var(--pad);
+  background: var(--bg);
+  border-top: 1px solid var(--line-soft);
+}
+.practice__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.68fr);
+  gap: clamp(40px, 8vw, 120px);
+  align-items: end;
+  margin-top: clamp(26px, 3vw, 42px);
+}
+.practice__title {
+  max-width: 12ch;
+  font-size: clamp(44px, 5.6vw, 84px);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+}
+.practice__body {
+  max-width: 460px;
+  padding-bottom: 6px;
+}
+.practice__body p {
+  font-family: var(--font-secondary);
+  font-size: clamp(14px, 1.15vw, 17px);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.64);
+}
+.practice__sign {
+  display: inline-block;
+  margin-top: 28px;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* ==========================================================================
    Works
    ========================================================================== */
 
@@ -750,7 +812,7 @@ html.no-js .preloader { display: none; }
   font-size: 9px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.5);
 }
 .work-row {
   position: relative;
@@ -1034,7 +1096,7 @@ html.no-js .preloader { display: none; }
   transition: color 0.3s ease, padding-left 0.35s var(--ease);
 }
 .skill-list li:hover { color: var(--lime); padding-left: 9px; }
-.skill-list li .secondary { font-size: 9px; color: rgba(255, 255, 255, 0.42); }
+.skill-list li .secondary { font-size: 9px; color: rgba(255, 255, 255, 0.5); }
 
 /* ==========================================================================
    Philosophy
@@ -1233,7 +1295,7 @@ html.no-js .preloader { display: none; }
   transition: background 0.4s ease, transform 0.55s var(--ease);
 }
 .service-card:hover .service-card__body { background: #131313; transform: translateY(-5px); }
-.service-card__kicker { color: rgba(255, 255, 255, 0.35); font-size: 9px; }
+.service-card__kicker { color: rgba(255, 255, 255, 0.5); font-size: 9px; }
 .service-card__body p {
   margin-top: 14px;
   font-size: clamp(18px, 1.55vw, 22px);
@@ -1285,7 +1347,16 @@ html.no-js .preloader { display: none; }
   line-height: 1.03;
   letter-spacing: -0.045em;
 }
-.services__statement .dim { color: #8c8c88; }
+.services__statement .dim {
+  display: block;
+  max-width: 760px;
+  margin-top: 22px;
+  font-family: var(--font-secondary);
+  font-size: clamp(15px, 1.25vw, 18px);
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #8c8c88;
+}
 .services__meta {
   display: flex;
   flex-direction: column;
@@ -1347,6 +1418,55 @@ html.no-js .preloader { display: none; }
 }
 
 /* ==========================================================================
+   Personal profile
+   ========================================================================== */
+
+.profile-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 0.34fr);
+  gap: clamp(50px, 9vw, 140px);
+  align-items: center;
+  padding: clamp(100px, 11vw, 160px) var(--pad);
+  background: #0c0c0c;
+  border-top: 1px solid var(--line-soft);
+}
+.profile-band__copy { max-width: 760px; }
+.profile-band__title {
+  margin-top: 18px;
+  font-size: clamp(46px, 5.6vw, 86px);
+  line-height: 0.92;
+  letter-spacing: -0.06em;
+}
+.profile-band__text {
+  max-width: 580px;
+  margin-top: 26px;
+  font-family: var(--font-secondary);
+  font-size: clamp(14px, 1.2vw, 17px);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.64);
+}
+.profile-band__link { margin-top: 30px; }
+.profile-band__figure {
+  justify-self: end;
+  width: min(260px, 100%);
+}
+.profile-band__figure img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 22%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  filter: grayscale(1) contrast(1.04);
+}
+.profile-band__figure figcaption {
+  margin-top: 10px;
+  font-size: 9px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.45);
+}
+.profile-band__figure figcaption span { color: var(--lime); }
+
+/* ==========================================================================
    Contact
    ========================================================================== */
 
@@ -1396,6 +1516,14 @@ html.no-js .preloader { display: none; }
 }
 .contact__inner { position: relative; z-index: 2; max-width: 1080px; text-align: center; }
 .contact .eyebrow { margin-bottom: 32px; }
+.contact__lead {
+  max-width: 620px;
+  margin: 28px auto 0;
+  font-family: var(--font-secondary);
+  font-size: clamp(14px, 1.15vw, 16px);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.62);
+}
 .contact__title {
   font-size: clamp(42px, 6.35vw, 92px);
   line-height: 0.98;
@@ -1515,12 +1643,12 @@ html.no-js .preloader { display: none; }
 .plaque__code span { color: rgba(255, 255, 255, 0.55); }
 .site-footer__copyright {
   margin: 0;
-  color: rgba(255, 255, 255, 0.42);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 9px;
   line-height: 1.5;
 }
 .site-footer__connect { display: flex; flex-direction: column; align-items: flex-end; text-align: right; }
-.site-footer__label { margin-bottom: 20px; color: rgba(255, 255, 255, 0.34); font-size: 9px; }
+.site-footer__label { margin-bottom: 20px; color: rgba(255, 255, 255, 0.5); font-size: 9px; }
 .footer-socials {
   display: flex;
   align-items: flex-start;
@@ -1553,7 +1681,7 @@ html.no-js .preloader { display: none; }
   margin-top: clamp(18px, 2vw, 24px);
   padding-top: 0;
   border-top: 0;
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.5);
 }
 .site-footer__bottom .secondary { font-size: 9px; color: inherit; }
 .back-to-top { color: rgba(255, 255, 255, 0.55); transition: color 0.25s ease; }
@@ -1746,6 +1874,14 @@ html.no-js .preloader { display: none; }
   .hero__portrait { width: min(56vw, 300px); max-width: none; }
   .hero__title { font-size: clamp(36px, 6.6vw, 52px); max-width: 680px; }
   .hero__bottom { padding-bottom: 22px; }
+  .practice__grid,
+  .profile-band {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    align-items: start;
+  }
+  .practice__title { max-width: none; font-size: clamp(46px, 8vw, 72px); }
+  .profile-band__figure { justify-self: start; width: min(210px, 60vw); }
   .works { grid-template-columns: 1fr; gap: 44px; }
   .works__intro { position: static; }
   .works__title,
@@ -1798,12 +1934,26 @@ html.no-js .preloader { display: none; }
   .hero__portrait { width: min(62vw, 290px); }
   .hero__eyebrow { margin-bottom: 18px; }
   .hero__title { font-size: clamp(35px, 9.1vw, 50px); line-height: 0.93; letter-spacing: -0.048em; }
-  .hero__bottom { grid-template-columns: 1fr auto; padding-bottom: 20px; }
+  .hero__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 20px;
+  }
   .hero__year { display: none; }
   .scroll-cue { justify-self: start; font-size: 11px; }
   .scroll-cue__line { width: 26px; }
+  .hero__actions { width: 100%; justify-content: space-between; gap: 12px; }
   .hero__cta { gap: 10px; padding-left: 15px; font-size: 9px; }
   .pill-btn__arrow { width: 28px; height: 28px; font-size: 12px; }
+  .hero__lead { margin-top: 20px; font-size: 14px; line-height: 1.55; }
+  .practice { padding-block: 100px; }
+  .practice__title { font-size: clamp(46px, 12vw, 64px); }
+  .profile-band { padding-block: 100px; gap: 30px; }
+  .profile-band__title { font-size: clamp(42px, 11.5vw, 62px); }
+  .profile-band__text { margin-top: 22px; }
+  .profile-band__link { margin-top: 24px; }
   .marquee__item { font-size: clamp(48px, 12vw, 76px); }
   .marquee__sep { font-size: 30px; margin-inline: 16px; }
   .works { padding-top: 100px; gap: 34px; }
@@ -1888,6 +2038,9 @@ html.no-js .preloader { display: none; }
   .scroll-cue__line { width: 20px; }
   .hero__cta { padding-left: 13px; gap: 8px; }
   .hero__cta .pill-btn__arrow { width: 26px; height: 26px; }
+  .hero__actions { flex-wrap: wrap; }
+  .practice__title { font-size: clamp(42px, 13vw, 56px); }
+  .profile-band__title { font-size: clamp(38px, 12vw, 52px); }
   .works__title { font-size: clamp(48px, 14vw, 62px); }
   .skills__title { font-size: clamp(42px, 13.5vw, 62px); }
   .work-row__name { font-size: 17px; }
