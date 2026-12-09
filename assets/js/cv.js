@@ -6,7 +6,7 @@
 (() => {
   'use strict';
 
-  const BASE_URL = 'https://shiftcreative.pages.dev/cv';
+  const BASE_URL = 'https://shiftcreative.pages.dev/cv/';
   const SUPPORTED = ['es', 'en'];
   const PDF = {
     es: '../assets/pdf/Bruno-Perez-CV-ES.pdf',

@@ -7,12 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://shiftcreative.pages.dev/cv</loc>
+    <loc>https://shiftcreative.pages.dev/cv/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://shiftcreative.pages.dev/cv?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shiftcreative.pages.dev/cv?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shiftcreative.pages.dev/cv"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://shiftcreative.pages.dev/cv/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shiftcreative.pages.dev/cv/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shiftcreative.pages.dev/cv/"/>
   </url>
 </urlset>
